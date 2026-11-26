@@ -1,0 +1,8 @@
+build/
+.vscode/
+.cache/
+
+# Generated binaries & local artifacts
+*.exe
+*.ppm
+pico_save.bin
